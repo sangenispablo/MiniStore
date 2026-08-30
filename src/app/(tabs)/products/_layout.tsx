@@ -7,6 +7,7 @@ export default function ProductsLayout() {
         name="index"
         options={{
           title: "Productos",
+          headerShown: false,
         }}
       />
 
